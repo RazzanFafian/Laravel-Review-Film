@@ -24,16 +24,4 @@ Dibuat sebagai latihan CRUD, autentikasi, relasi database, dan manajemen data be
   - Hapus review
 - Kelola pengguna (opsional)
 
----
-
-
----
-
-## ⚙️ Instalasi & Setup
-
-### 1. Clone Repository
-```bash
-git clone https://github.com/USERNAME/NAMA-REPO.git
-cd NAMA-REPO
-
 
